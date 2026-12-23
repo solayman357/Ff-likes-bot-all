@@ -1,0 +1,9 @@
+requests
+python-telegram-bot==21.6
+httpx>=0.27
+apscheduler
+aiohttp
+protobuf>=5.27.0
+pycryptodome
+pytz
+GitPython

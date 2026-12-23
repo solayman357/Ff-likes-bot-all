@@ -1,0 +1,71 @@
+services:
+  - type: web_service
+    name: ff-likes-bot-1-api
+    runtime: python
+    rootDirectory: api
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: API_KEY
+        sync: false
+      - key: TOKEN_STORAGE_DIR
+        value: "."
+      - key: DISABLE_AUTO_REFRESH
+        value: "1"
+      - key: KV_STORAGE_ENABLED
+        value: "true"
+      - key: KV_API_URL
+        value: "https://api.cloudflare.com/client/v4"
+      - key: KV_ACCOUNT_ID
+        sync: false
+      - key: KV_NAMESPACE_ID
+        sync: false
+      - key: KV_API_TOKEN
+        sync: false
+    healthCheckPath: /health
+
+  - type: web_service
+    name: ff-likes-bot-1c
+    runtime: python
+    rootDirectory: bot
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: ENCODED_KEY
+        sync: false
+      - key: GITHUB_TOKEN
+        sync: false
+      - key: GITHUB_DATA_BRANCH
+        value: bot-data
+      - key: API_URL
+        fromService:
+          name: ff-likes-bot-1-api
+          type: web_service
+          property: url
+    healthCheckPath: /health
+
+  - type: cron_job
+    name: ff-likes-bot-1-api-refresh-cron
+    schedule: "0 */4 * * *"
+    runtime: python
+    rootDirectory: api
+    buildCommand: pip install -r requirements.txt
+    startCommand: python refresh_cron.py
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: API_URL
+        fromService:
+          name: ff-likes-bot-1-api
+          type: web_service
+          property: url
+      - key: API_KEY
+        sync: false

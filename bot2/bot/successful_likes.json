@@ -1,0 +1,2650 @@
+{
+  "likes": [
+    {
+      "target_uid": "9919624906",
+      "region": "BD",
+      "likes_given": 153,
+      "before": 4206,
+      "after": 4359,
+      "requested_by": 6653566625,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "3143708628",
+      "region": "BD",
+      "likes_given": 127,
+      "before": 6209,
+      "after": 6336,
+      "requested_by": 8814099626,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "1827618377",
+      "region": "BD",
+      "likes_given": 128,
+      "before": 3359,
+      "after": 3487,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "9564897214",
+      "region": "BD",
+      "likes_given": 124,
+      "before": 8331,
+      "after": 8455,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "5025265295",
+      "region": "BD",
+      "likes_given": 114,
+      "before": 5929,
+      "after": 6043,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "912423159",
+      "region": "BD",
+      "likes_given": 118,
+      "before": 18050,
+      "after": 18168,
+      "requested_by": 5741317682,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "9157303175",
+      "region": "BD",
+      "likes_given": 126,
+      "before": 4981,
+      "after": 5107,
+      "requested_by": 6653566625,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "8912701338",
+      "region": "BD",
+      "likes_given": 71,
+      "before": 6596,
+      "after": 6667,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "5557113342",
+      "region": "BD",
+      "likes_given": 64,
+      "before": 40863,
+      "after": 40927,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "7916025076",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 2602,
+      "after": 2603,
+      "requested_by": 7826826103,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "9783475307",
+      "region": "BD",
+      "likes_given": 44,
+      "before": 8781,
+      "after": 8825,
+      "requested_by": 7192230885,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "9844230626",
+      "region": "BD",
+      "likes_given": 38,
+      "before": 12111,
+      "after": 12149,
+      "requested_by": 5945952531,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "10170047381",
+      "region": "BD",
+      "likes_given": 42,
+      "before": 3590,
+      "after": 3632,
+      "requested_by": 7192230885,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "779478502",
+      "region": "BD",
+      "likes_given": 36,
+      "before": 37988,
+      "after": 38024,
+      "requested_by": 7826826103,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "10171816283",
+      "region": "BD",
+      "likes_given": 27,
+      "before": 3185,
+      "after": 3212,
+      "requested_by": 8711290163,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "2248913527",
+      "region": "BD",
+      "likes_given": 45,
+      "before": 20587,
+      "after": 20632,
+      "requested_by": 7731749346,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "2646821775",
+      "region": "BD",
+      "likes_given": 27,
+      "before": 2785,
+      "after": 2812,
+      "requested_by": 8936959954,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "9338431267",
+      "region": "BD",
+      "likes_given": 24,
+      "before": 10246,
+      "after": 10270,
+      "requested_by": 6707223366,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "912423159",
+      "region": "BD",
+      "likes_given": 6,
+      "before": 18189,
+      "after": 18195,
+      "requested_by": 5741317682,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "2396226975",
+      "region": "BD",
+      "likes_given": 13,
+      "before": 4298,
+      "after": 4311,
+      "requested_by": 8951937824,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "2104498835",
+      "region": "BD",
+      "likes_given": 56,
+      "before": 27391,
+      "after": 27447,
+      "requested_by": 6832137108,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "3095923132",
+      "region": "BD",
+      "likes_given": 20,
+      "before": 18363,
+      "after": 18383,
+      "requested_by": 6832137108,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "3160310173",
+      "region": "BD",
+      "likes_given": 13,
+      "before": 22069,
+      "after": 22082,
+      "requested_by": 6041793409,
+      "timestamp": "2026-11-05"
+    },
+    {
+      "target_uid": "19018213359",
+      "region": "BD",
+      "likes_given": 191,
+      "before": 61,
+      "after": 252,
+      "requested_by": 7538976834,
+      "timestamp": "2026-11-06"
+    },
+    {
+      "target_uid": "7315029479",
+      "region": "BD",
+      "likes_given": 169,
+      "before": 3956,
+      "after": 4125,
+      "requested_by": 8120926973,
+      "timestamp": "2026-11-06"
+    },
+    {
+      "target_uid": "1326717914",
+      "region": "BD",
+      "likes_given": 48,
+      "before": 27384,
+      "after": 27432,
+      "requested_by": 8664218773,
+      "timestamp": "2026-11-06"
+    },
+    {
+      "target_uid": "6690008048",
+      "region": "BD",
+      "likes_given": 36,
+      "before": 35416,
+      "after": 35452,
+      "requested_by": 1800250693,
+      "timestamp": "2026-11-06"
+    },
+    {
+      "target_uid": "9364031860",
+      "region": "BD",
+      "likes_given": 5,
+      "before": 1845,
+      "after": 1850,
+      "requested_by": 7447596395,
+      "timestamp": "2026-11-06"
+    },
+    {
+      "target_uid": "7166106037",
+      "region": "BD",
+      "likes_given": 4,
+      "before": 36123,
+      "after": 36127,
+      "requested_by": 7447596395,
+      "timestamp": "2026-11-06"
+    },
+    {
+      "target_uid": "1245205414",
+      "region": "BD",
+      "likes_given": 5,
+      "before": 18940,
+      "after": 18945,
+      "requested_by": 8120926973,
+      "timestamp": "2026-11-06"
+    },
+    {
+      "target_uid": "7036280834",
+      "region": "BD",
+      "likes_given": 2,
+      "before": 18690,
+      "after": 18692,
+      "requested_by": 6581968371,
+      "timestamp": "2026-11-06"
+    },
+    {
+      "target_uid": "2300590670",
+      "region": "BD",
+      "likes_given": 35,
+      "before": 64637,
+      "after": 64672,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-06"
+    },
+    {
+      "target_uid": "3160310173",
+      "region": "BD",
+      "likes_given": 87,
+      "before": 22082,
+      "after": 22169,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-06"
+    },
+    {
+      "target_uid": "18447421638",
+      "region": "BD",
+      "likes_given": 25,
+      "before": 3235,
+      "after": 3260,
+      "requested_by": 8711290163,
+      "timestamp": "2026-11-06"
+    },
+    {
+      "target_uid": "1326717914",
+      "region": "BD",
+      "likes_given": 37,
+      "before": 27456,
+      "after": 27493,
+      "requested_by": 8664218773,
+      "timestamp": "2026-11-06"
+    },
+    {
+      "target_uid": "2809754645",
+      "region": "BD",
+      "likes_given": 30,
+      "before": 5537,
+      "after": 5567,
+      "requested_by": 6990249653,
+      "timestamp": "2026-11-06"
+    },
+    {
+      "target_uid": "912423159",
+      "region": "BD",
+      "likes_given": 39,
+      "before": 18219,
+      "after": 18258,
+      "requested_by": 5741317682,
+      "timestamp": "2026-11-06"
+    },
+    {
+      "target_uid": "1159995010",
+      "region": "BD",
+      "likes_given": 167,
+      "before": 6150,
+      "after": 6317,
+      "requested_by": 7447596395,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "9364031860",
+      "region": "BD",
+      "likes_given": 164,
+      "before": 1872,
+      "after": 2036,
+      "requested_by": 7447596395,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "701228374",
+      "region": "BD",
+      "likes_given": 20,
+      "before": 30299,
+      "after": 30319,
+      "requested_by": 1800250693,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "4346326137",
+      "region": "BD",
+      "likes_given": 87,
+      "before": 2325,
+      "after": 2412,
+      "requested_by": 1300739789,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "9252056676",
+      "region": "PK",
+      "likes_given": 69,
+      "before": 863,
+      "after": 932,
+      "requested_by": 5876592687,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "842521060",
+      "region": "PK",
+      "likes_given": 67,
+      "before": 19165,
+      "after": 19232,
+      "requested_by": 8421948568,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "9344572107",
+      "region": "PK",
+      "likes_given": 65,
+      "before": 19313,
+      "after": 19378,
+      "requested_by": 8421948568,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "3143708628",
+      "region": "BD",
+      "likes_given": 50,
+      "before": 6401,
+      "after": 6451,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "17748275104",
+      "region": "TH",
+      "likes_given": 47,
+      "before": 32,
+      "after": 79,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "2418063107",
+      "region": "TH",
+      "likes_given": 43,
+      "before": 6209,
+      "after": 6252,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "8394779758",
+      "region": "BD",
+      "likes_given": 43,
+      "before": 3989,
+      "after": 4032,
+      "requested_by": 8120926973,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "12345678",
+      "region": "BD",
+      "likes_given": 3,
+      "before": 4238899,
+      "after": 4238902,
+      "requested_by": 6653566625,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "9367470594",
+      "region": "BD",
+      "likes_given": 40,
+      "before": 1155,
+      "after": 1195,
+      "requested_by": 8536637963,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "7211590343",
+      "region": "ME",
+      "likes_given": 14,
+      "before": 9415,
+      "after": 9429,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "9032624555",
+      "region": "BD",
+      "likes_given": 38,
+      "before": 8110,
+      "after": 8148,
+      "requested_by": 7318111850,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "9379887497",
+      "region": "ME",
+      "likes_given": 16,
+      "before": 1488,
+      "after": 1504,
+      "requested_by": 7021683943,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "10027296043",
+      "region": "ME",
+      "likes_given": 40,
+      "before": 1797,
+      "after": 1837,
+      "requested_by": 7021683943,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "13678958436",
+      "region": "ME",
+      "likes_given": 15,
+      "before": 964,
+      "after": 979,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "12168614731",
+      "region": "TH",
+      "likes_given": 35,
+      "before": 1198,
+      "after": 1233,
+      "requested_by": 8800497037,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "19039395169",
+      "region": "TH",
+      "likes_given": 35,
+      "before": 4,
+      "after": 39,
+      "requested_by": 8868420169,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "6879818182",
+      "region": "BD",
+      "likes_given": 152,
+      "before": 12177,
+      "after": 12329,
+      "requested_by": 7250954125,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "2643344424",
+      "region": "BD",
+      "likes_given": 77,
+      "before": 22455,
+      "after": 22532,
+      "requested_by": 7318111850,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "9032624555",
+      "region": "BD",
+      "likes_given": 74,
+      "before": 8148,
+      "after": 8222,
+      "requested_by": 7318111850,
+      "timestamp": "2026-11-07"
+    },
+    {
+      "target_uid": "9564897214",
+      "region": "BD",
+      "likes_given": 61,
+      "before": 8797,
+      "after": 8858,
+      "requested_by": 8711290163,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "1159995010",
+      "region": "BD",
+      "likes_given": 56,
+      "before": 6345,
+      "after": 6401,
+      "requested_by": 7447596395,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "701228374",
+      "region": "BD",
+      "likes_given": 134,
+      "before": 30321,
+      "after": 30455,
+      "requested_by": 1800250693,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "5913999586",
+      "region": "BD",
+      "likes_given": 49,
+      "before": 22899,
+      "after": 22948,
+      "requested_by": 8708256059,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "2071750032",
+      "region": "BD",
+      "likes_given": 38,
+      "before": 20058,
+      "after": 20096,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "15546951072",
+      "region": "PK",
+      "likes_given": 19,
+      "before": 5142,
+      "after": 5161,
+      "requested_by": 8329926766,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "4346326137",
+      "region": "BD",
+      "likes_given": 22,
+      "before": 2432,
+      "after": 2454,
+      "requested_by": 1300739789,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "7250954125",
+      "region": "BD",
+      "likes_given": 6,
+      "before": 101,
+      "after": 107,
+      "requested_by": 7250954125,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "14702171674",
+      "region": "BD",
+      "likes_given": 79,
+      "before": 1388,
+      "after": 1467,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "9364031860",
+      "region": "BD",
+      "likes_given": 23,
+      "before": 2039,
+      "after": 2062,
+      "requested_by": 7447596395,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "7211590343",
+      "region": "ME",
+      "likes_given": 23,
+      "before": 9453,
+      "after": 9476,
+      "requested_by": 7021683943,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "13678958436",
+      "region": "ME",
+      "likes_given": 23,
+      "before": 1002,
+      "after": 1025,
+      "requested_by": 7021683943,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "10027296043",
+      "region": "ME",
+      "likes_given": 20,
+      "before": 1859,
+      "after": 1879,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "3143708628",
+      "region": "BD",
+      "likes_given": 20,
+      "before": 6454,
+      "after": 6474,
+      "requested_by": 8814099626,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "2248913527",
+      "region": "BD",
+      "likes_given": 20,
+      "before": 20780,
+      "after": 20800,
+      "requested_by": 7731749346,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "9379887497",
+      "region": "ME",
+      "likes_given": 19,
+      "before": 1540,
+      "after": 1559,
+      "requested_by": 7664011424,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "1870806678",
+      "region": "BD",
+      "likes_given": 19,
+      "before": 3132,
+      "after": 3151,
+      "requested_by": 6378484919,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "6577153989",
+      "region": "BD",
+      "likes_given": 9,
+      "before": 3355,
+      "after": 3364,
+      "requested_by": 8613189647,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "6619478664",
+      "region": "BD",
+      "likes_given": 5,
+      "before": 6272,
+      "after": 6277,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "8125935406",
+      "region": "BD",
+      "likes_given": 17,
+      "before": 5447,
+      "after": 5464,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "2347846606",
+      "region": "BD",
+      "likes_given": 39,
+      "before": 2364,
+      "after": 2403,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "5781543205",
+      "region": "BD",
+      "likes_given": 33,
+      "before": 13357,
+      "after": 13390,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "6933111427",
+      "region": "BD",
+      "likes_given": 32,
+      "before": 5986,
+      "after": 6018,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "1737367777",
+      "region": "BD",
+      "likes_given": 27,
+      "before": 32435,
+      "after": 32462,
+      "requested_by": 8120926973,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "4550734023",
+      "region": "BD",
+      "likes_given": 25,
+      "before": 4250,
+      "after": 4275,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "1006155903",
+      "region": "BD",
+      "likes_given": 8,
+      "before": 148982,
+      "after": 148990,
+      "requested_by": 9093029033,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "18447421638",
+      "region": "BD",
+      "likes_given": 21,
+      "before": 3275,
+      "after": 3296,
+      "requested_by": 8711290163,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "912423159",
+      "region": "BD",
+      "likes_given": 20,
+      "before": 18304,
+      "after": 18324,
+      "requested_by": 5741317682,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "9344572107",
+      "region": "BD",
+      "likes_given": 127,
+      "before": 19628,
+      "after": 19755,
+      "requested_by": 8880814090,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "9783475307",
+      "region": "BD",
+      "likes_given": 183,
+      "before": 8898,
+      "after": 9081,
+      "requested_by": 7192230885,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "10170047381",
+      "region": "BD",
+      "likes_given": 188,
+      "before": 3700,
+      "after": 3888,
+      "requested_by": 7192230885,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "9564897214",
+      "region": "BD",
+      "likes_given": 94,
+      "before": 8880,
+      "after": 8974,
+      "requested_by": 8711290163,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "18447421638",
+      "region": "BD",
+      "likes_given": 188,
+      "before": 3315,
+      "after": 3503,
+      "requested_by": 8711290163,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "2585223535",
+      "region": "BD",
+      "likes_given": 88,
+      "before": 19191,
+      "after": 19279,
+      "requested_by": 7484163214,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "701228374",
+      "region": "BD",
+      "likes_given": 143,
+      "before": 30462,
+      "after": 30605,
+      "requested_by": 1800250693,
+      "timestamp": "2026-11-08"
+    },
+    {
+      "target_uid": "2071750032",
+      "region": "BD",
+      "likes_given": 11,
+      "before": 20195,
+      "after": 20206,
+      "requested_by": 7244779909,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "9561094912",
+      "region": "PK",
+      "likes_given": 161,
+      "before": 2387,
+      "after": 2548,
+      "requested_by": 5876592687,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "18462879419",
+      "region": "BD",
+      "likes_given": 79,
+      "before": 400,
+      "after": 479,
+      "requested_by": 8421948568,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "9364031860",
+      "region": "BD",
+      "likes_given": 151,
+      "before": 2084,
+      "after": 2235,
+      "requested_by": 7447596395,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "1159995010",
+      "region": "BD",
+      "likes_given": 75,
+      "before": 6429,
+      "after": 6504,
+      "requested_by": 7447596395,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "5913999586",
+      "region": "BD",
+      "likes_given": 141,
+      "before": 23016,
+      "after": 23157,
+      "requested_by": 8708256059,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "17600000044",
+      "region": "ID",
+      "likes_given": 14,
+      "before": 10982,
+      "after": 10996,
+      "requested_by": 7914144273,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "8712630322",
+      "region": "BD",
+      "likes_given": 90,
+      "before": 99053,
+      "after": 99143,
+      "requested_by": 1300739789,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "7166106037",
+      "region": "BD",
+      "likes_given": 17,
+      "before": 36584,
+      "after": 36601,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "481546828",
+      "region": "BD",
+      "likes_given": 130,
+      "before": 148789,
+      "after": 148919,
+      "requested_by": 1300739789,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "12535615443",
+      "region": "BD",
+      "likes_given": 126,
+      "before": 2735,
+      "after": 2861,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "8968009689",
+      "region": "BD",
+      "likes_given": 74,
+      "before": 42,
+      "after": 116,
+      "requested_by": 7650299256,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "7968009689",
+      "region": "BD",
+      "likes_given": 58,
+      "before": 704,
+      "after": 762,
+      "requested_by": 7650299256,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "11548966461",
+      "region": "BD",
+      "likes_given": 15,
+      "before": 783,
+      "after": 798,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "5732985701",
+      "region": "BD",
+      "likes_given": 20,
+      "before": 1032,
+      "after": 1052,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "6398574539",
+      "region": "BD",
+      "likes_given": 4,
+      "before": 12094,
+      "after": 12098,
+      "requested_by": 8807433205,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "6047840611",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 867,
+      "after": 868,
+      "requested_by": 8839048967,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "4924453753",
+      "region": "BD",
+      "likes_given": 2,
+      "before": 13014,
+      "after": 13016,
+      "requested_by": 6917442195,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "7968009689",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 762,
+      "after": 962,
+      "requested_by": 7650299256,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "3143708628",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 6487,
+      "after": 6687,
+      "requested_by": 8814099626,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "4982380273",
+      "region": "BD",
+      "likes_given": 198,
+      "before": 49019,
+      "after": 49217,
+      "requested_by": 5752248585,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "12299097061",
+      "region": "BD",
+      "likes_given": 199,
+      "before": 18825,
+      "after": 19024,
+      "requested_by": 7930621019,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "9667537000",
+      "region": "BD",
+      "likes_given": 194,
+      "before": 11242,
+      "after": 11436,
+      "requested_by": 7761331930,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "912423159",
+      "region": "BD",
+      "likes_given": 187,
+      "before": 18344,
+      "after": 18531,
+      "requested_by": 5741317682,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "1752265969",
+      "region": "BD",
+      "likes_given": 184,
+      "before": 51372,
+      "after": 51556,
+      "requested_by": 6889177654,
+      "timestamp": "2026-11-09"
+    },
+    {
+      "target_uid": "2071750032",
+      "region": "BD",
+      "likes_given": 127,
+      "before": 20206,
+      "after": 20333,
+      "requested_by": 7244779909,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "2809754645",
+      "region": "BD",
+      "likes_given": 56,
+      "before": 5826,
+      "after": 5882,
+      "requested_by": 6990249653,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "7166106037",
+      "region": "BD",
+      "likes_given": 182,
+      "before": 36628,
+      "after": 36810,
+      "requested_by": 7447596395,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "2104498835",
+      "region": "BD",
+      "likes_given": 90,
+      "before": 28096,
+      "after": 28186,
+      "requested_by": 6430637249,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "3095923132",
+      "region": "BD",
+      "likes_given": 148,
+      "before": 19001,
+      "after": 19149,
+      "requested_by": 6430637249,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "9364031860",
+      "region": "BD",
+      "likes_given": 73,
+      "before": 2236,
+      "after": 2309,
+      "requested_by": 7447596395,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "1254234988",
+      "region": "BD",
+      "likes_given": 138,
+      "before": 647,
+      "after": 785,
+      "requested_by": 6832137108,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "14649826529",
+      "region": "BD",
+      "likes_given": 67,
+      "before": 2069,
+      "after": 2136,
+      "requested_by": 6832137108,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "481546828",
+      "region": "BD",
+      "likes_given": 114,
+      "before": 148932,
+      "after": 149046,
+      "requested_by": 1300739789,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "701228374",
+      "region": "BD",
+      "likes_given": 27,
+      "before": 30616,
+      "after": 30643,
+      "requested_by": 1800250693,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "12535615443",
+      "region": "BD",
+      "likes_given": 105,
+      "before": 2870,
+      "after": 2975,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "8192324239",
+      "region": "BD",
+      "likes_given": 2,
+      "before": 6545,
+      "after": 6547,
+      "requested_by": 8558402831,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "6516449826",
+      "region": "BD",
+      "likes_given": 162,
+      "before": 4803,
+      "after": 4965,
+      "requested_by": 8662263637,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "2643344424",
+      "region": "BD",
+      "likes_given": 21,
+      "before": 22687,
+      "after": 22708,
+      "requested_by": 7318111850,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "9032624555",
+      "region": "BD",
+      "likes_given": 157,
+      "before": 8425,
+      "after": 8582,
+      "requested_by": 7318111850,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "842521060",
+      "region": "BD",
+      "likes_given": 24,
+      "before": 19484,
+      "after": 19508,
+      "requested_by": 8421948568,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "15239185177",
+      "region": "BD",
+      "likes_given": 147,
+      "before": 4466,
+      "after": 4613,
+      "requested_by": 8421948568,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "9919624906",
+      "region": "BD",
+      "likes_given": 27,
+      "before": 5124,
+      "after": 5151,
+      "requested_by": 6653566625,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "1679670024",
+      "region": "BD",
+      "likes_given": 145,
+      "before": 20542,
+      "after": 20687,
+      "requested_by": 8089887689,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "5913999586",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 23202,
+      "after": 23203,
+      "requested_by": 8708256059,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "8729432380",
+      "region": "BD",
+      "likes_given": 31,
+      "before": 4757,
+      "after": 4788,
+      "requested_by": 8537282974,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "13683068614",
+      "region": "BD",
+      "likes_given": 80,
+      "before": 2392,
+      "after": 2472,
+      "requested_by": 6653566625,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "6047840611",
+      "region": "BD",
+      "likes_given": 101,
+      "before": 868,
+      "after": 969,
+      "requested_by": 8839048967,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "6435315602",
+      "region": "BD",
+      "likes_given": 78,
+      "before": 2607,
+      "after": 2685,
+      "requested_by": 8839048967,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "945672344",
+      "region": "BD",
+      "likes_given": 2,
+      "before": 10774,
+      "after": 10776,
+      "requested_by": 5401282675,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "18980382389",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 1,
+      "after": 2,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "14716420144",
+      "region": "BD",
+      "likes_given": 145,
+      "before": 1351,
+      "after": 1496,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "18447421638",
+      "region": "BD",
+      "likes_given": 136,
+      "before": 3503,
+      "after": 3639,
+      "requested_by": 8711290163,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "4160289077",
+      "region": "BD",
+      "likes_given": 133,
+      "before": 16139,
+      "after": 16272,
+      "requested_by": 8455566447,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "7418425705",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 1567,
+      "after": 1568,
+      "requested_by": 8034554548,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "14979481600",
+      "region": "BD",
+      "likes_given": 113,
+      "before": 5469,
+      "after": 5582,
+      "requested_by": 8034554548,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "13987810411",
+      "region": "BD",
+      "likes_given": 14,
+      "before": 8774,
+      "after": 8788,
+      "requested_by": 8194801766,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "9564897214",
+      "region": "BD",
+      "likes_given": 73,
+      "before": 9020,
+      "after": 9093,
+      "requested_by": 8711290163,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "3504633919",
+      "region": "BD",
+      "likes_given": 41,
+      "before": 16076,
+      "after": 16117,
+      "requested_by": 7650299256,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "7968009689",
+      "region": "BD",
+      "likes_given": 22,
+      "before": 963,
+      "after": 985,
+      "requested_by": 7650299256,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "2261778711",
+      "region": "BD",
+      "likes_given": 16,
+      "before": 23809,
+      "after": 23825,
+      "requested_by": 7418245711,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "6879818182",
+      "region": "BD",
+      "likes_given": 72,
+      "before": 12717,
+      "after": 12789,
+      "requested_by": 7250954125,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "7418425705",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 1590,
+      "after": 1790,
+      "requested_by": 8034554548,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "14979481600",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 5603,
+      "after": 5803,
+      "requested_by": 8034554548,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "9783475307",
+      "region": "BD",
+      "likes_given": 199,
+      "before": 9135,
+      "after": 9334,
+      "requested_by": 7192230885,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "3095923132",
+      "region": "BD",
+      "likes_given": 37,
+      "before": 19263,
+      "after": 19300,
+      "requested_by": 6430637249,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "912423159",
+      "region": "BD",
+      "likes_given": 153,
+      "before": 18537,
+      "after": 18690,
+      "requested_by": 5741317682,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "701228374",
+      "region": "BD",
+      "likes_given": 76,
+      "before": 30695,
+      "after": 30771,
+      "requested_by": 1800250693,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "4982380273",
+      "region": "BD",
+      "likes_given": 129,
+      "before": 49221,
+      "after": 49350,
+      "requested_by": 5752248585,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "9667537000",
+      "region": "BD",
+      "likes_given": 192,
+      "before": 11436,
+      "after": 11628,
+      "requested_by": 7930621019,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "17600000044",
+      "region": "BD",
+      "likes_given": 73,
+      "before": 11265,
+      "after": 11338,
+      "requested_by": 7914144273,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "12299097061",
+      "region": "BD",
+      "likes_given": 194,
+      "before": 19024,
+      "after": 19218,
+      "requested_by": 7761331930,
+      "timestamp": "2026-11-10"
+    },
+    {
+      "target_uid": "2071750032",
+      "region": "BD",
+      "likes_given": 138,
+      "before": 20337,
+      "after": 20475,
+      "requested_by": 7244779909,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "18436705695",
+      "region": "BD",
+      "likes_given": 115,
+      "before": 1086,
+      "after": 1201,
+      "requested_by": 6092330060,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "7166106037",
+      "region": "BD",
+      "likes_given": 147,
+      "before": 36833,
+      "after": 36980,
+      "requested_by": 7447596395,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "9364031860",
+      "region": "BD",
+      "likes_given": 135,
+      "before": 2330,
+      "after": 2465,
+      "requested_by": 7447596395,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "11795394699",
+      "region": "BD",
+      "likes_given": 88,
+      "before": 431,
+      "after": 519,
+      "requested_by": 6092330060,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "6516449826",
+      "region": "BD",
+      "likes_given": 51,
+      "before": 4981,
+      "after": 5032,
+      "requested_by": 8662263637,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "19068653136",
+      "region": "BD",
+      "likes_given": 65,
+      "before": 53,
+      "after": 118,
+      "requested_by": 8662263637,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "9344572107",
+      "region": "BD",
+      "likes_given": 59,
+      "before": 19897,
+      "after": 19956,
+      "requested_by": 8558402831,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "18447421638",
+      "region": "BD",
+      "likes_given": 45,
+      "before": 3640,
+      "after": 3685,
+      "requested_by": 8711290163,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "2044470008",
+      "region": "BD",
+      "likes_given": 116,
+      "before": 12316,
+      "after": 12432,
+      "requested_by": 6889177654,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "842521060",
+      "region": "BD",
+      "likes_given": 46,
+      "before": 19530,
+      "after": 19576,
+      "requested_by": 8558402831,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "16706730182",
+      "region": "BD",
+      "likes_given": 67,
+      "before": 6612,
+      "after": 6679,
+      "requested_by": 7019036995,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "5798076980",
+      "region": "BD",
+      "likes_given": 6,
+      "before": 8643,
+      "after": 8649,
+      "requested_by": 6041793409,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "6499731603",
+      "region": "BD",
+      "likes_given": 99,
+      "before": 529,
+      "after": 628,
+      "requested_by": 6041793409,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "15239185177",
+      "region": "BD",
+      "likes_given": 105,
+      "before": 4634,
+      "after": 4739,
+      "requested_by": 8421948568,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "1679670024",
+      "region": "BD",
+      "likes_given": 93,
+      "before": 20712,
+      "after": 20805,
+      "requested_by": 8089887689,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "1891144918",
+      "region": "BD",
+      "likes_given": 7,
+      "before": 67309,
+      "after": 67316,
+      "requested_by": 8421948568,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "8416388833",
+      "region": "ID",
+      "likes_given": 128,
+      "before": 3883,
+      "after": 4011,
+      "requested_by": 8957100683,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "3143708628",
+      "region": "BD",
+      "likes_given": 71,
+      "before": 6711,
+      "after": 6782,
+      "requested_by": 8814099626,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "4160289077",
+      "region": "BD",
+      "likes_given": 92,
+      "before": 16312,
+      "after": 16404,
+      "requested_by": 8455566447,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "14716420144",
+      "region": "BD",
+      "likes_given": 101,
+      "before": 1577,
+      "after": 1678,
+      "requested_by": 9081214972,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "3137264044",
+      "region": "BD",
+      "likes_given": 39,
+      "before": 3587,
+      "after": 3626,
+      "requested_by": 5119565179,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "3227055272",
+      "region": "BD",
+      "likes_given": 49,
+      "before": 19484,
+      "after": 19533,
+      "requested_by": 7960906460,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "18816856704",
+      "region": "BD",
+      "likes_given": 71,
+      "before": 63,
+      "after": 134,
+      "requested_by": 9081214972,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "3410158259",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 12536,
+      "after": 12537,
+      "requested_by": 8425501800,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "2617744034",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 27147,
+      "after": 27148,
+      "requested_by": 8427494318,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "4663736777",
+      "region": "BD",
+      "likes_given": 91,
+      "before": 2213,
+      "after": 2304,
+      "requested_by": 8427494318,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "3296510984",
+      "region": "BD",
+      "likes_given": 4,
+      "before": 22455,
+      "after": 22459,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "4329975847",
+      "region": "BD",
+      "likes_given": 19,
+      "before": 5032,
+      "after": 5051,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "2589828821",
+      "region": "BD",
+      "likes_given": 75,
+      "before": 14441,
+      "after": 14516,
+      "requested_by": 7292057781,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "18555186423",
+      "region": "BD",
+      "likes_given": 4,
+      "before": 85,
+      "after": 89,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "9842089191",
+      "region": "BD",
+      "likes_given": 52,
+      "before": 1721,
+      "after": 1773,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "14165207827",
+      "region": "BD",
+      "likes_given": 40,
+      "before": 2582,
+      "after": 2622,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "7637239581",
+      "region": "BD",
+      "likes_given": 56,
+      "before": 23179,
+      "after": 23235,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "7691061039",
+      "region": "BD",
+      "likes_given": 41,
+      "before": 8642,
+      "after": 8683,
+      "requested_by": 6385222318,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "2897854303",
+      "region": "BD",
+      "likes_given": 14,
+      "before": 6563,
+      "after": 6577,
+      "requested_by": 8616096419,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "8729432380",
+      "region": "BD",
+      "likes_given": 4,
+      "before": 4804,
+      "after": 4808,
+      "requested_by": 8537282974,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "13987810411",
+      "region": "BD",
+      "likes_given": 55,
+      "before": 8827,
+      "after": 8882,
+      "requested_by": 8194801766,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "8158971261",
+      "region": "BD",
+      "likes_given": 14,
+      "before": 5171,
+      "after": 5185,
+      "requested_by": 6461710175,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "10797588345",
+      "region": "BD",
+      "likes_given": 4,
+      "before": 3044,
+      "after": 3048,
+      "requested_by": 7726826740,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "3584386144",
+      "region": "BD",
+      "likes_given": 41,
+      "before": 3064,
+      "after": 3105,
+      "requested_by": 8728427543,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "11331239506",
+      "region": "BD",
+      "likes_given": 43,
+      "before": 6877,
+      "after": 6920,
+      "requested_by": 8556008552,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "14716420144",
+      "region": "BD",
+      "likes_given": 5,
+      "before": 1711,
+      "after": 1716,
+      "requested_by": 9081214972,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "18816856704",
+      "region": "BD",
+      "likes_given": 16,
+      "before": 155,
+      "after": 171,
+      "requested_by": 9081214972,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "16925649317",
+      "region": "BD",
+      "likes_given": 3,
+      "before": 305,
+      "after": 308,
+      "requested_by": 6933423174,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "2084428604",
+      "region": "BD",
+      "likes_given": 16,
+      "before": 13329,
+      "after": 13345,
+      "requested_by": 6933423174,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "19062889626",
+      "region": "BD",
+      "likes_given": 14,
+      "before": 248,
+      "after": 262,
+      "requested_by": 7070373798,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "7968009689",
+      "region": "BD",
+      "likes_given": 13,
+      "before": 1006,
+      "after": 1019,
+      "requested_by": 8273889077,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "3686115453",
+      "region": "BD",
+      "likes_given": 12,
+      "before": 10536,
+      "after": 10548,
+      "requested_by": 6530358367,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "2741338494",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 472,
+      "after": 473,
+      "requested_by": 7650299256,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "10583548682",
+      "region": "BD",
+      "likes_given": 167,
+      "before": 8175,
+      "after": 8342,
+      "requested_by": 8563650155,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "18293133456",
+      "region": "BD",
+      "likes_given": 152,
+      "before": 1264,
+      "after": 1416,
+      "requested_by": 8563650155,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "6879818182",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 12798,
+      "after": 12998,
+      "requested_by": 8619002652,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "2104498835",
+      "region": "BD",
+      "likes_given": 199,
+      "before": 28343,
+      "after": 28542,
+      "requested_by": 6430637249,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "3095923132",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 19302,
+      "after": 19502,
+      "requested_by": 6430637249,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "1254234988",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 790,
+      "after": 990,
+      "requested_by": 6832137108,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "14649826529",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 2141,
+      "after": 2341,
+      "requested_by": 6832137108,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "4402036844",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 1642,
+      "after": 1842,
+      "requested_by": 7250954125,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "5235614080",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 4932,
+      "after": 5132,
+      "requested_by": 7250954125,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "912423159",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 18695,
+      "after": 18895,
+      "requested_by": 5741317682,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "2938168737",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 46130,
+      "after": 46330,
+      "requested_by": 6759527012,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "3296510984",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 22467,
+      "after": 22667,
+      "requested_by": 7396291026,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "3289252557",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 12883,
+      "after": 13083,
+      "requested_by": 8291446564,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "2793785882",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 20199,
+      "after": 20399,
+      "requested_by": 6759527012,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "1535115455",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 1042,
+      "after": 1242,
+      "requested_by": 8291446564,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "9783475307",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 9336,
+      "after": 9536,
+      "requested_by": 7192230885,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "10170047381",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 4047,
+      "after": 4247,
+      "requested_by": 7192230885,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "13551872571",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 5007,
+      "after": 5207,
+      "requested_by": 7484163214,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "3232546486",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 604,
+      "after": 804,
+      "requested_by": 7484163214,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "1759690410",
+      "region": "BD",
+      "likes_given": 191,
+      "before": 36975,
+      "after": 37166,
+      "requested_by": 6704018349,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "6813768658",
+      "region": "BD",
+      "likes_given": 173,
+      "before": 12764,
+      "after": 12937,
+      "requested_by": 6704018349,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "6516449826",
+      "region": "BD",
+      "likes_given": 182,
+      "before": 5044,
+      "after": 5226,
+      "requested_by": 8662263637,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "12734039036",
+      "region": "BD",
+      "likes_given": 178,
+      "before": 867,
+      "after": 1045,
+      "requested_by": 7914144273,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "19068653136",
+      "region": "BD",
+      "likes_given": 186,
+      "before": 119,
+      "after": 305,
+      "requested_by": 8662263637,
+      "timestamp": "2026-11-11"
+    },
+    {
+      "target_uid": "2342367997",
+      "region": "BD",
+      "likes_given": 121,
+      "before": 16880,
+      "after": 17001,
+      "requested_by": 6092330060,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "2071750032",
+      "region": "BD",
+      "likes_given": 183,
+      "before": 20475,
+      "after": 20658,
+      "requested_by": 7244779909,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "18436705695",
+      "region": "BD",
+      "likes_given": 181,
+      "before": 1222,
+      "after": 1403,
+      "requested_by": 6092330060,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "1752265969",
+      "region": "BD",
+      "likes_given": 168,
+      "before": 51747,
+      "after": 51915,
+      "requested_by": 6889177654,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "4982380273",
+      "region": "BD",
+      "likes_given": 3,
+      "before": 49563,
+      "after": 49566,
+      "requested_by": 5752248585,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "7166106037",
+      "region": "BD",
+      "likes_given": 149,
+      "before": 36981,
+      "after": 37130,
+      "requested_by": 7447596395,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "11795394699",
+      "region": "BD",
+      "likes_given": 59,
+      "before": 519,
+      "after": 578,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "3641138640",
+      "region": "BD",
+      "likes_given": 46,
+      "before": 3218,
+      "after": 3264,
+      "requested_by": 7607264221,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "4160289077",
+      "region": "BD",
+      "likes_given": 167,
+      "before": 16408,
+      "after": 16575,
+      "requested_by": 8455566447,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "3199612960",
+      "region": "BD",
+      "likes_given": 121,
+      "before": 10795,
+      "after": 10916,
+      "requested_by": 9248753326,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "3336041321",
+      "region": "BD",
+      "likes_given": 157,
+      "before": 8202,
+      "after": 8359,
+      "requested_by": 8661592076,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "14165207827",
+      "region": "BD",
+      "likes_given": 72,
+      "before": 2624,
+      "after": 2696,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "12906376315",
+      "region": "TH",
+      "likes_given": 180,
+      "before": 454,
+      "after": 634,
+      "requested_by": 8523055424,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "1679670024",
+      "region": "BD",
+      "likes_given": 53,
+      "before": 20830,
+      "after": 20883,
+      "requested_by": 8089887689,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "15657970052",
+      "region": "PK",
+      "likes_given": 121,
+      "before": 5877,
+      "after": 5998,
+      "requested_by": 8329926766,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "842521060",
+      "region": "BD",
+      "likes_given": 37,
+      "before": 19596,
+      "after": 19633,
+      "requested_by": 8558402831,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "701228374",
+      "region": "BD",
+      "likes_given": 144,
+      "before": 30771,
+      "after": 30915,
+      "requested_by": 1800250693,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "18462879419",
+      "region": "BD",
+      "likes_given": 40,
+      "before": 571,
+      "after": 611,
+      "requested_by": 8421948568,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "5913999586",
+      "region": "BD",
+      "likes_given": 58,
+      "before": 23404,
+      "after": 23462,
+      "requested_by": 8708256059,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "481546828",
+      "region": "BD",
+      "likes_given": 81,
+      "before": 149120,
+      "after": 149201,
+      "requested_by": 1300739789,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "2589828821",
+      "region": "BD",
+      "likes_given": 49,
+      "before": 14536,
+      "after": 14585,
+      "requested_by": 7292057781,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "2885436079",
+      "region": "BD",
+      "likes_given": 67,
+      "before": 28765,
+      "after": 28832,
+      "requested_by": 8503387107,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "7970337802",
+      "region": "BD",
+      "likes_given": 52,
+      "before": 12171,
+      "after": 12223,
+      "requested_by": 7294665767,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "3227055272",
+      "region": "BD",
+      "likes_given": 45,
+      "before": 19533,
+      "after": 19578,
+      "requested_by": 7960906460,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "3137264044",
+      "region": "BD",
+      "likes_given": 24,
+      "before": 3676,
+      "after": 3700,
+      "requested_by": 5119565179,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "9844230626",
+      "region": "BD",
+      "likes_given": 31,
+      "before": 12236,
+      "after": 12267,
+      "requested_by": 5945952531,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "11548966461",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 808,
+      "after": 809,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "2094722163",
+      "region": "BD",
+      "likes_given": 2,
+      "before": 14491,
+      "after": 14493,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "12131827007",
+      "region": "BD",
+      "likes_given": 2,
+      "before": 4242,
+      "after": 4244,
+      "requested_by": 6457247407,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "2958541374",
+      "region": "BD",
+      "likes_given": 36,
+      "before": 3976,
+      "after": 4012,
+      "requested_by": 7250954125,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "9155726797",
+      "region": "BD",
+      "likes_given": 10,
+      "before": 247,
+      "after": 257,
+      "requested_by": 8563650155,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "7281266002",
+      "region": "BD",
+      "likes_given": 28,
+      "before": 15627,
+      "after": 15655,
+      "requested_by": 7250954125,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "2875715317",
+      "region": "BD",
+      "likes_given": 4,
+      "before": 15453,
+      "after": 15457,
+      "requested_by": 8357808904,
+      "timestamp": "2026-11-12"
+    },
+    {
+      "target_uid": "9667537000",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 11833,
+      "after": 11834,
+      "requested_by": 7930621019,
+      "timestamp": "2026-11-13"
+    },
+    {
+      "target_uid": "1184264975",
+      "region": "DB",
+      "likes_given": 144,
+      "before": 10175,
+      "after": 10319,
+      "requested_by": 7891570066,
+      "timestamp": "2026-11-13"
+    },
+    {
+      "target_uid": "701228374",
+      "region": "BD",
+      "likes_given": 35,
+      "before": 30938,
+      "after": 30973,
+      "requested_by": 1800250693,
+      "timestamp": "2026-11-13"
+    },
+    {
+      "target_uid": "9842089191",
+      "region": "BD",
+      "likes_given": 37,
+      "before": 1820,
+      "after": 1857,
+      "requested_by": 7607264221,
+      "timestamp": "2026-11-13"
+    },
+    {
+      "target_uid": "11795394699",
+      "region": "BD",
+      "likes_given": 17,
+      "before": 578,
+      "after": 595,
+      "requested_by": 6092330060,
+      "timestamp": "2026-11-13"
+    },
+    {
+      "target_uid": "7970337802",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 12358,
+      "after": 12359,
+      "requested_by": 7294665767,
+      "timestamp": "2026-11-13"
+    },
+    {
+      "target_uid": "842521060",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 19656,
+      "after": 19657,
+      "requested_by": 8421948568,
+      "timestamp": "2026-11-13"
+    },
+    {
+      "target_uid": "9358946653",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 12481,
+      "after": 12482,
+      "requested_by": 8185686250,
+      "timestamp": "2026-11-13"
+    },
+    {
+      "target_uid": "9783475307",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 9559,
+      "after": 9560,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-14"
+    },
+    {
+      "target_uid": "8756891419",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 4355,
+      "after": 4356,
+      "requested_by": 8541252584,
+      "timestamp": "2026-11-14"
+    },
+    {
+      "target_uid": "4663736777",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 2369,
+      "after": 2370,
+      "requested_by": 6526583918,
+      "timestamp": "2026-11-14"
+    },
+    {
+      "target_uid": "9919624906",
+      "region": "BD",
+      "likes_given": 158,
+      "before": 5410,
+      "after": 5568,
+      "requested_by": 6653566625,
+      "timestamp": "2026-11-14"
+    },
+    {
+      "target_uid": "6879818182",
+      "region": "BD",
+      "likes_given": 200,
+      "before": 13266,
+      "after": 13466,
+      "requested_by": 7250954125,
+      "timestamp": "2026-11-14"
+    },
+    {
+      "target_uid": "18293133456",
+      "region": "BD",
+      "likes_given": 199,
+      "before": 1488,
+      "after": 1687,
+      "requested_by": 8563650155,
+      "timestamp": "2026-11-14"
+    },
+    {
+      "target_uid": "10583548682",
+      "region": "BD",
+      "likes_given": 65,
+      "before": 8847,
+      "after": 8912,
+      "requested_by": 9248753326,
+      "timestamp": "2026-11-14"
+    },
+    {
+      "target_uid": "7691061039",
+      "region": "BD",
+      "likes_given": 1,
+      "before": 8858,
+      "after": 8859,
+      "requested_by": 6385222318,
+      "timestamp": "2026-11-15"
+    },
+    {
+      "target_uid": "6462547592",
+      "region": "BD",
+      "likes_given": 139,
+      "before": 19432,
+      "after": 19571,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-15"
+    },
+    {
+      "target_uid": "6462547592",
+      "region": "BD",
+      "likes_given": 8,
+      "before": 19571,
+      "after": 19579,
+      "requested_by": 7176002628,
+      "timestamp": "2026-11-15"
+    },
+    {
+      "target_uid": "12648574029",
+      "region": "BD",
+      "likes_given": 51,
+      "before": 7463,
+      "after": 7514,
+      "requested_by": 6653566625,
+      "timestamp": "2026-11-15"
+    },
+    {
+      "target_uid": "16706730182",
+      "region": "BD",
+      "likes_given": 14,
+      "before": 7126,
+      "after": 7140,
+      "requested_by": 7019036995,
+      "timestamp": "2026-11-15"
+    }
+  ]
+}
