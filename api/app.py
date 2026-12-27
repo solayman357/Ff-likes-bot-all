@@ -2,7 +2,7 @@
 # Author: zexxyh4x
 
 from flask import Flask, request, jsonify
-import asyncio, os, sys, json, binascii, logging, warnings
+import asyncio, os, sys, json, binascii, logging, warnings, uuid
 import requests, aiohttp
 from datetime import datetime
 
@@ -18,9 +18,12 @@ from Crypto.Util.Padding import pad
 from google.protobuf.json_format import MessageToJson
 from google.protobuf.message import DecodeError
 
+from refresh_tokens import run_refresh
+
 import like_pb2
 import uid_generator_pb2
 import visit_count_pb2
+import subprocess, sys
 
 RELEASE_VERSION = "OB56"
 HOST = "0.0.0.0"
@@ -29,17 +32,83 @@ PORT = int(os.environ.get("PORT", 5000))
 
 
 # ── Bot 1 speed features ──
-LIKE_CONCURRENCY = int(os.environ.get("LIKE_CONCURRENCY", "400"))
-LIKE_LIMIT_BACKOFF = 0.5
+LIKE_CONCURRENCY = int(os.environ.get("LIKE_CONCURRENCY", "1500"))
+LIKE_LIMIT_BACKOFF = 0.0   # no backoff between likes
 LIKES_PER_TOKEN_PER_DAY = 100
 LIKES_PER_USER_REQUEST = 50000
 MAX_SEND_SECONDS = 30
-LIKE_RETRY_ROUNDS = 1
+LIKE_RETRY_ROUNDS = 1      # single pass, no retry delay
 LIKE_SEND_CHUNK = 10000
-LIKE_SEND_CHUNK_DELAY = 0
+LIKE_SEND_CHUNK_DELAY = 0  # no delay between chunks
 
 _TOKEN_USAGE = {}   # token -> likes sent today
 _TOKEN_FAILURES = {}   # token -> failure count
+
+# ── 7-hour auto JWT refresh state ──
+import threading
+import time as _time
+
+_REFRESH_LOCK = threading.Lock()
+_REFRESH_RUNNING = False
+_REFRESH_LAST_REPORT = {}
+
+
+def _run_refresh_cycle(run_id, started_at, accounts_file=None):
+    """Worker: run one full token refresh cycle (clear old tokens, generate
+    new JWTs from account credentials, save back into token files) and record
+    a report compatible with /refresh_status consumers."""
+    global _REFRESH_RUNNING, _REFRESH_LAST_REPORT
+    report = {}
+    try:
+        result = run_refresh(accounts_file=accounts_file, log=log.info) or {}
+        report = {
+            "run_id": run_id,
+            "started_at": started_at,
+            "finished_at": int(_time.time()),
+            "status": "completed",
+            "final_valid_jwt_count": int(result.get("bd", 0)) + int(result.get("ind", 0)),
+            "valid_count": int(result.get("success", 0)),
+            "source_count": int(result.get("total", 0)),
+            "source_account_count": int(result.get("total", 0)),
+            "min_required": 1,
+            "bd": int(result.get("bd", 0)),
+            "ind": int(result.get("ind", 0)),
+            "error": result.get("error"),
+        }
+    except Exception as e:
+        log.error(f"REFRESH | cycle failed: {e}")
+        report = {
+            "run_id": run_id,
+            "started_at": started_at,
+            "finished_at": int(_time.time()),
+            "status": "failed",
+            "error": str(e),
+        }
+    finally:
+        _REFRESH_LAST_REPORT = report
+        with _REFRESH_LOCK:
+            _REFRESH_RUNNING = False
+    return report
+
+
+def _start_refresh_async(accounts_file=None):
+    """Start a refresh cycle in a background thread.
+
+    Returns (run_id, started_at), or None if a cycle is already running."""
+    global _REFRESH_RUNNING
+    with _REFRESH_LOCK:
+        if _REFRESH_RUNNING:
+            return None
+        _REFRESH_RUNNING = True
+    run_id = uuid.uuid4().hex[:12]
+    started_at = int(_time.time())
+    t = threading.Thread(
+        target=_run_refresh_cycle,
+        args=(run_id, started_at, accounts_file),
+        daemon=True,
+    )
+    t.start()
+    return run_id, started_at
 
 
 class _Fmt(logging.Formatter):
@@ -216,7 +285,7 @@ async def send_like(enc_uid_hex, token, url):
 LIKE_LIMIT_MARKER = b"DAILY_LIKE_PROFILE_LIMIT"
 LIKE_SEND_CHUNK = 10000
 LIKE_SEND_CHUNK_DELAY = 0
-LIKE_RETRY_ROUNDS = 4
+LIKE_RETRY_ROUNDS = 1   # single pass, no retry delay
 
 
 async def _send_single_like_with_retries(session, encrypted_like_payload, token_dict, url, attempts=2):
@@ -554,7 +623,110 @@ def status():
     }), 200
 
 
+# ── Token refresh endpoints (7-hour auto JWT cycle) ──
+
+def _validate_refresh_key():
+    """Validate API_KEY from query param if API_KEY env is set."""
+    expected = os.environ.get("API_KEY", "")
+    if not expected:
+        return None
+    provided = request.args.get("key", "")
+    if provided != expected:
+        return jsonify({"status": "unauthorized", "error": "invalid key"}), 401
+    return None
+
+
+@app.route('/refresh', methods=['GET'])
+def handle_refresh():
+    """Trigger a token refresh cycle (clear old tokens, generate new JWTs
+    from account credentials, save back into token files).
+    Returns immediately with run_id; the cycle runs in background."""
+    auth_error = _validate_refresh_key()
+    if auth_error:
+        return auth_error
+
+    res = _start_refresh_async()
+    if res is None:
+        return jsonify({
+            "status": "already_running",
+            "refresh_running": True,
+        }), 200
+
+    run_id, started_at = res
+    return jsonify({
+        "status": "started",
+        "refresh_running": True,
+        "run_id": run_id,
+        "started_at": started_at,
+        "timestamp": datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
+    }), 200
+
+
+@app.route('/refresh_status', methods=['GET'])
+def handle_refresh_status():
+    """Report current token bank status and last refresh report."""
+    auth_error = _validate_refresh_key()
+    if auth_error:
+        return auth_error
+
+    tokens = load_tokens("BD") or []
+    ind_tokens = load_tokens("IND") or []
+    bd_count = len(tokens) if isinstance(tokens, list) else 0
+    ind_count = len(ind_tokens) if isinstance(ind_tokens, list) else 0
+
+    return jsonify({
+        "status": "online",
+        "refresh_running": bool(_REFRESH_RUNNING),
+        "valid_tokens_in_bank": bd_count + ind_count,
+        "last_report": _REFRESH_LAST_REPORT,
+        "bd_token_count": bd_count,
+        "ind_token_count": ind_count,
+        "timestamp": datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
+    }), 200
+
+
+def _start_token_refresh_scheduler():
+    """Background thread that runs the token refresh cycle every 7 hours.
+    At cycle start all old tokens are removed, then new JWTs are generated
+    from account credentials and saved back into the token files."""
+    import threading
+
+    interval_hours = int(os.environ.get("AUTO_REFRESH_INTERVAL_HOURS", "7"))
+    disable = os.environ.get("DISABLE_AUTO_REFRESH", "0") == "1"
+
+    if disable:
+        log.info(f"SCHED | Auto-refresh disabled via DISABLE_AUTO_REFRESH=1")
+        return
+
+    def _loop():
+        first_run = True
+        while True:
+            if first_run:
+                first_run = False
+                try:
+                    tokens = load_tokens("BD") or []
+                    ind_tokens = load_tokens("IND") or []
+                    bank_count = (len(tokens) if isinstance(tokens, list) else 0) + \
+                                 (len(ind_tokens) if isinstance(ind_tokens, list) else 0)
+                    if bank_count == 0:
+                        log.info("SCHED | Token bank empty at startup — running immediate refresh")
+                        _start_refresh_async()
+                except Exception as e:
+                    log.error(f"SCHED | startup bank check failed: {e}")
+            _time.sleep(interval_hours * 3600)
+            try:
+                log.info(f"SCHED | {interval_hours}h token refresh cycle starting")
+                _start_refresh_async()
+            except Exception as e:
+                log.error(f"SCHED | refresh trigger failed: {e}")
+
+    t = threading.Thread(target=_loop, daemon=True)
+    t.start()
+    log.info(f"SCHED | Auto-refresh scheduler started (interval={interval_hours}h)")
+
+
 if __name__ == '__main__':
     print(f"zexxyh4x FF Like API | {RELEASE_VERSION} | http://{HOST}:{PORT}")
     print("servers: IND BR US SAC NA BD")
+    _start_token_refresh_scheduler()
     app.run(host=HOST, port=PORT, debug=False, use_reloader=False)

@@ -49,3 +49,4 @@ api/test_tokens.py
 
 # GitHub Actions workflow (needs PAT with "workflow" scope to push)
 .github/
+bot2_accounts*
