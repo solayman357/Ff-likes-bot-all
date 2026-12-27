@@ -4,5 +4,4 @@ aiohttp
 googleapis-common-protos
 pycryptodome
 protobuf
-blackboxprotobuf
 Werkzeug
