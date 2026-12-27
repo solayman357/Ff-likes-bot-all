@@ -1,8 +1,9 @@
 services:
-  - type: web_service
+  - type: web
     name: ff-likes-bot-1-api
     runtime: python
-    rootDirectory: api
+    plan: free
+    rootDir: api
     buildCommand: pip install -r requirements.txt
     startCommand: python app.py
     envVars:
@@ -14,6 +15,8 @@ services:
         value: "."
       - key: DISABLE_AUTO_REFRESH
         value: "1"
+      - key: AUTO_REFRESH_INTERVAL_HOURS
+        value: "7"
       - key: KV_STORAGE_ENABLED
         value: "true"
       - key: KV_API_URL
@@ -26,10 +29,11 @@ services:
         sync: false
     healthCheckPath: /status
 
-  - type: web_service
+  - type: web
     name: ff-likes-bot-1c
     runtime: python
-    rootDirectory: bot
+    plan: free
+    rootDir: bot
     buildCommand: pip install -r requirements.txt
     startCommand: python app.py
     envVars:
@@ -48,24 +52,6 @@ services:
       - key: API_URL
         fromService:
           name: ff-likes-bot-1-api
-          type: web_service
-          property: url
+          type: web
+          envVarKey: RENDER_EXTERNAL_HOSTNAME
     healthCheckPath: /status
-
-  - type: cron_job
-    name: ff-likes-bot-1-api-refresh-cron
-    schedule: "0 */4 * * *"
-    runtime: python
-    rootDirectory: api
-    buildCommand: pip install -r requirements.txt
-    startCommand: python refresh_cron.py
-    envVars:
-      - key: PYTHONUNBUFFERED
-        value: "1"
-      - key: API_URL
-        fromService:
-          name: ff-likes-bot-1-api
-          type: web_service
-          property: url
-      - key: API_KEY
-        sync: false
