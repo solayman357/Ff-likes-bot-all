@@ -189,7 +189,7 @@ def _token_file(region):
         return os.path.join(_api_dir, "nwwakktoken_ind.json")
     if region in ("BR", "US", "SAC", "NA"):
         return os.path.join(_api_dir, "token_br.json")
-    return os.path.join(_api_dir, "newwtoken_bd.json")
+    return os.path.join(_api_dir, "jwt_token (7).json")
 
 
 def load_tokens(region):
@@ -565,7 +565,7 @@ def token_info():
         except Exception:
             return 0
 
-    tokens = _load_json("newwtoken_bd.json") or []
+    tokens = _load_json("jwt_token (7).json") or []
     token_count = len(tokens)
     combined = token_count
 
@@ -598,7 +598,7 @@ def token_info():
             "total_ind_accounts": 0,
         },
         "files": {
-            "newwtoken_bd.json": {"token_count": token_count},
+            "jwt_token (7).json": {"token_count": token_count},
             "nwwakktoken_ind.json": {"token_count": ind_token_count},
             "account_bd.txt": {"token_count": total_accounts},
         },
