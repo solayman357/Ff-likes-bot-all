@@ -14,7 +14,7 @@ services:
       - key: TOKEN_STORAGE_DIR
         value: "."
       - key: DISABLE_AUTO_REFRESH
-        value: "0"
+        value: "1"
       - key: AUTO_REFRESH_INTERVAL_HOURS
         value: "7"
       - key: KV_STORAGE_ENABLED
