@@ -1,7 +1,6 @@
 Flask[async]
 requests
 aiohttp
-googleapis-common-protos
 pycryptodome
 protobuf>=4.21.0
 Werkzeug
