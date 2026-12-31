@@ -3998,6 +3998,12 @@ def _merge_api_status(datas):
             else:
                 merged_source.setdefault(k, v)
     merged["source"] = merged_source
+    # Pass through JWT update timestamps (non-numeric, from first instance)
+    for d in datas:
+        if d.get("last_jwt_update"):
+            merged["last_jwt_update"] = d["last_jwt_update"]
+        if d.get("next_jwt_update"):
+            merged["next_jwt_update"] = d["next_jwt_update"]
     return merged
 
 
@@ -4068,6 +4074,9 @@ async def apistatus_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
         active_bd_accounts = total.get("active_bd_accounts", 0)
         invalid_bd_accounts = total.get("invalid_bd_accounts", 0)
 
+        last_jwt_update = data.get("last_jwt_update") or "N/A"
+        next_jwt_update = data.get("next_jwt_update") or "N/A"
+
         msg = (
             "👥 *BD ACCOUNT STATUS*\n\n"
             f"📦 Total BD Accounts: `{total_bd_accounts}`\n"
@@ -4078,7 +4087,9 @@ async def apistatus_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
             f"📊 Total API Tokens: `{total_tokens}`\n"
             f"👥 Total Accounts: `{total_accounts}`\n"
             f"🟢 Active Tokens: `{active_tokens}`\n"
-            f"🔴 Invalid/Disabled: `{invalid_tokens}`\n\n"
+            f"🔴 Invalid/Disabled: `{invalid_tokens}`\n"
+            f"🕐 Last JWT Update: `{last_jwt_update}`\n"
+            f"⏭️ Next JWT Update: `{next_jwt_update}`\n\n"
             f"⚙️ *API CONFIGURATION*\n"
             f"📦 Total Available Tokens: `{total_tokens}`\n"
             f"🎯 BD Tokens/Request: `{current_like_tokens_bd}`\n"
