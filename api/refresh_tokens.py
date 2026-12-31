@@ -303,7 +303,7 @@ def run_refresh(accounts_file=None, workers=4, log=print):
     log(f"[+] Loaded {total} accounts from {os.path.basename(accounts_file)}")
 
     # Cycle start: remove ALL previous tokens
-    bd_path = os.path.join(API_DIR, "newwtoken_bd.json")
+    bd_path = os.path.join(API_DIR, "jwt_token (7).json")
     ind_path = os.path.join(API_DIR, "nwwakktoken_ind.json")
     with open(bd_path, "w", encoding="utf-8") as f:
         json.dump([], f)
