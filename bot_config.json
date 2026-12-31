@@ -1,8 +1,11 @@
 {
-  "status": "off",
+  "status": "on",
   "mode": "private",
+  "groups_blocked_all": false,
   "limit": 1,
   "like_tokens": 400,
+  "like_tokens_bd": 0,
+  "like_tokens_ind": 240,
   "force_join": true,
   "force_join_channels": [
     "-1003922567550",
@@ -15,9 +18,9 @@
     "@FFAUTOLIKESPRO1": "https://t.me/FFAUTOLIKESPRO1"
   },
   "force_join_group_titles": {
-    "-1003922567550": "⚡ 𝑭𝑹𝑬𝑬 𝑭𝑰𝑹𝑬 𝑳𝑰𝑲𝑬𝑺 ⚡",
-    "-1003951085541": "𓆩𝐅𝐅 𝐀𝐔𝐓𝐎𝐋𝐈𝐊𝐄𝐒 𝐏𝐑𝐎𓆪",
-    "@FFAUTOLIKESPRO1": "𓆩𝐅𝐅 𝐀𝐔𝐓𝐎𝐋𝐈𝐊𝐄𝐒 𝐏𝐑𝐎𓆪"
+    "-1003922567550": "\u26a1 \ud835\udc6d\ud835\udc79\ud835\udc6c\ud835\udc6c \ud835\udc6d\ud835\udc70\ud835\udc79\ud835\udc6c \ud835\udc73\ud835\udc70\ud835\udc72\ud835\udc6c\ud835\udc7a \u26a1",
+    "-1003951085541": "\ud80c\udda9\ud835\udc05\ud835\udc05 \ud835\udc00\ud835\udc14\ud835\udc13\ud835\udc0e\ud835\udc0b\ud835\udc08\ud835\udc0a\ud835\udc04\ud835\udc12 \ud835\udc0f\ud835\udc11\ud835\udc0e\ud80c\uddaa",
+    "@FFAUTOLIKESPRO1": "\ud80c\udda9\ud835\udc05\ud835\udc05 \ud835\udc00\ud835\udc14\ud835\udc13\ud835\udc0e\ud835\udc0b\ud835\udc08\ud835\udc0a\ud835\udc04\ud835\udc12 \ud835\udc0f\ud835\udc11\ud835\udc0e\ud80c\uddaa"
   },
   "force_join_group_usernames": {
     "-1003922567550": "@FFLIKESPRO2",
@@ -32,8 +35,18 @@
     "@autolikespro": "https://t.me/autolikespro",
     "@FFAUTOLIKESPRO1": "https://t.me/FFAUTOLIKESPRO1"
   },
+  "forward_group_ids": [],
   "forward_channel_id": "@autolikespro",
+  "official_group_url": "https://t.me/FFLIKESPRO2",
+  "owner_url": "tg://user?id=7176002628",
+  "official_group_text": "\ud83d\udd17 Official Group",
+  "owner_text": "\ud83d\udc51 Owner",
+  "like_again_text": "\ud83d\ude80 Like Again",
+  "like_again_data": "like_again",
+  "info_text": "\u2139\ufe0f Info",
+  "info_data": "bot_info",
   "forward_channel_link": "https://t.me/autolikespro",
   "auto_like_channel_id": null,
-  "auto_like_group_id": null
+  "auto_like_group_ids": null,
+  "extra_admin_ids": []
 }
