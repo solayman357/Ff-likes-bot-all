@@ -4,4 +4,3 @@ aiohttp
 pycryptodome
 protobuf>=4.21.0
 Werkzeug
-blackboxprotobuf

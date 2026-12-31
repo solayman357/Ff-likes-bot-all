@@ -205,7 +205,8 @@ def SendMajorLogin(AccessToken, OpenId, Region="IND", Platform=4):
             return None
         ProtoBytes = Response.content[PROTOBUF_OFFSET:]
         try:
-            Decoded, _ = __import__('blackboxprotobuf').decode_message(ProtoBytes)
+            bp = __import__('blackboxprotobuf')
+            Decoded, _ = bp.decode_message(ProtoBytes)
             Jwt = FindJwtInDecoded(Decoded)
             if Jwt:
                 return Jwt
