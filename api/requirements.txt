@@ -3,6 +3,6 @@ requests
 aiohttp
 googleapis-common-protos
 pycryptodome
-protobuf
+protobuf>=4.21.0
 Werkzeug
 blackboxprotobuf
