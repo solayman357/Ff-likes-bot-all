@@ -4,8 +4,8 @@
   "groups_blocked_all": false,
   "limit": 1,
   "like_tokens": 400,
-  "like_tokens_bd": 0,
-  "like_tokens_ind": 240,
+  "like_tokens_bd": 400,
+  "like_tokens_ind": 400,
   "force_join": true,
   "force_join_channels": [
     "-1003922567550",
