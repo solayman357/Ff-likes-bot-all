@@ -537,12 +537,23 @@ def home():
 @app.route('/apistatus', methods=['GET'])
 def apistatus():
     tokens = load_tokens("BD")
+    last_report = _REFRESH_LAST_REPORT or {}
+    last_update = None
+    if last_report.get("finished_at"):
+        last_update = datetime.fromtimestamp(last_report["finished_at"]).strftime('%Y-%m-%d %H:%M:%S')
+    interval = int(os.environ.get("AUTO_REFRESH_INTERVAL_HOURS", "7"))
+    next_update = None
+    if last_report.get("finished_at"):
+        next_update = datetime.fromtimestamp(last_report["finished_at"] + interval * 3600).strftime('%Y-%m-%d %H:%M:%S')
     return jsonify({
         "status": "online",
         "version": RELEASE_VERSION,
         "active_tokens": len(tokens) if tokens else 0,
         "total_api_tokens": len(tokens) if tokens else 0,
         "token_file": _token_file("BD"),
+        "last_jwt_update": last_update,
+        "next_jwt_update": next_update,
+        "refresh_interval_hours": interval,
         "timestamp": datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
     }), 200
 
@@ -609,6 +620,9 @@ def token_info():
             "source_account_count": total_accounts,
             "account_source_file": "account_bd.txt",
         },
+        "last_jwt_update": datetime.fromtimestamp((_REFRESH_LAST_REPORT or {}).get("finished_at", 0)).strftime('%Y-%m-%d %H:%M:%S') if (_REFRESH_LAST_REPORT or {}).get("finished_at") else None,
+        "next_jwt_update": datetime.fromtimestamp((_REFRESH_LAST_REPORT or {}).get("finished_at", 0) + int(os.environ.get("AUTO_REFRESH_INTERVAL_HOURS", "7")) * 3600).strftime('%Y-%m-%d %H:%M:%S') if (_REFRESH_LAST_REPORT or {}).get("finished_at") else None,
+        "refresh_interval_hours": int(os.environ.get("AUTO_REFRESH_INTERVAL_HOURS", "7")),
         "timestamp": datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
     }), 200
 
