@@ -53,6 +53,15 @@
       "after": 221846,
       "requested_by": 7250954125,
       "timestamp": "2026-11-13"
+    },
+    {
+      "target_uid": "5933029554",
+      "region": "BD",
+      "likes_given": 6,
+      "before": 42760,
+      "after": 42766,
+      "requested_by": 7176002628,
+      "timestamp": "2026-12-31"
     }
   ]
 }
