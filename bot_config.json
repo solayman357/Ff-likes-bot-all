@@ -48,7 +48,8 @@
   "forward_channel_link": "https://t.me/autolikespro",
   "auto_like_channel_id": "@FFAUTOLIKESPRO1",
   "auto_like_group_ids": [
-    -1003951085541
+    -1003951085541,
+    -1003757135843
   ],
   "extra_admin_ids": []
 }
