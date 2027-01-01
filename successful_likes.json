@@ -62,6 +62,15 @@
       "after": 42766,
       "requested_by": 7176002628,
       "timestamp": "2026-12-31"
+    },
+    {
+      "target_uid": "19196969054",
+      "region": "SG",
+      "likes_given": 25,
+      "before": 66,
+      "after": 91,
+      "requested_by": 7176002628,
+      "timestamp": "2027-01-01"
     }
   ]
 }
