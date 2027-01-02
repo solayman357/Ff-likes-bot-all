@@ -6,19 +6,11 @@
   "like_tokens": 400,
   "like_tokens_bd": 400,
   "like_tokens_ind": 400,
-  "force_join": true,
-  "force_join_channels": [
-    "-1004339456524"
-  ],
-  "force_join_links": {
-    "-1004339456524": "https://t.me/+DoMCbkcRUAU0MWVl"
-  },
-  "force_join_group_titles": {
-    "-1004339456524": "\ud835\udc0c\ud835\udc04\ud835\udc03\ud835\udc14\ud835\udc12\ud835\udc00 \ud835\udc0b\ud835\udc08\ud835\udc0a\ud835\udc04 \ud835\udc06\ud835\udc11\ud835\udc0e\ud835\udc14\ud835\udc0f"
-  },
-  "force_join_group_usernames": {
-    "-1004339456524": "@MEDUSA_LIKE"
-  },
+  "force_join": false,
+  "force_join_channels": [],
+  "force_join_links": {},
+  "force_join_group_titles": {},
+  "force_join_group_usernames": {},
   "forward_channel_ids": [
     "@autolikespro",
     "@FFAUTOLIKESPRO1"
