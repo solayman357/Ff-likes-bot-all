@@ -1,4 +1,11 @@
 {
   "chats": {},
-  "users": {}
+  "users": {
+    "8960025871": {
+      "user_id": 8960025871,
+      "username": "Sadiyamm11",
+      "first_name": "miss Sadia",
+      "added_at": "2027-01-02"
+    }
+  }
 }
