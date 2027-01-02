@@ -1,5 +1,12 @@
 {
-  "chats": {},
+  "chats": {
+    "-1003757135843": {
+      "chat_id": -1003757135843,
+      "chat_type": "supergroup",
+      "title": "LIKE SELL",
+      "added_at": "2027-01-02"
+    }
+  },
   "users": {
     "8960025871": {
       "user_id": 8960025871,
