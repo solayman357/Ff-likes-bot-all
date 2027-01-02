@@ -116,6 +116,15 @@
       "after": 4488,
       "requested_by": 8388868810,
       "timestamp": "2027-01-02"
+    },
+    {
+      "target_uid": "2227513747",
+      "region": "ME",
+      "likes_given": 63,
+      "before": 12636,
+      "after": 12699,
+      "requested_by": 8685987474,
+      "timestamp": "2027-01-02"
     }
   ]
 }
