@@ -251,6 +251,15 @@
       "after": 2566,
       "requested_by": 8535095463,
       "timestamp": "2027-01-02"
+    },
+    {
+      "target_uid": "1340665254",
+      "region": "BD",
+      "likes_given": 26,
+      "before": 22767,
+      "after": 22793,
+      "requested_by": 7598114429,
+      "timestamp": "2027-01-02"
     }
   ]
 }
