@@ -80,6 +80,15 @@
       "after": 2120,
       "requested_by": 7176002628,
       "timestamp": "2027-01-01"
+    },
+    {
+      "target_uid": "5711739501",
+      "region": "BD",
+      "likes_given": 95,
+      "before": 11713,
+      "after": 11808,
+      "requested_by": 7176002628,
+      "timestamp": "2027-01-02"
     }
   ]
 }
