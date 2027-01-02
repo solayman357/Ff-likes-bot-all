@@ -1408,8 +1408,8 @@ async def execute_auto_like_task(task):
         return
 
     # Determine how many tokens to request this time
-    # Cap at remaining to avoid exceeding target
-    tokens_to_request = min(remaining, 400)  # Max 400 per API request
+    # Cap at remaining to avoid exceeding target; allow full bank up to 10000
+    tokens_to_request = min(remaining, 10000)  # Max 10000 per API request
 
     try:
         # Call the existing like API
